@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+/*
+ * Celestine Studio — Luxury Dark Editorial Design Tokens
+ */
+:root {
+  --bg-primary: #050505;
+  --bg-secondary: #0b0b0c;
+  --bg-card: #101011;
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.74);
+  --text-muted: rgba(255, 255, 255, 0.52);
+  --border-soft: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.34);
+  --accent-warm: #cfc6b8;
+}
+
+@theme {
+  --font-script: "Great Vibes", cursive;
+  --font-brand: "Westbury Press", "Cinzel Decorative", "Cormorant Garamond", Georgia, serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-obsidian: #050505;
+  --color-charcoal: #0b0b0c;
+  --color-surface: #101011;
+  --color-ivory: #cfc6b8;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.7;
+    letter-spacing: 0.01em;
+    overflow-x: clip;
+  }
+
+  section[id] {
+    scroll-margin-top: 84px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--accent-warm);
+    outline-offset: 3px;
+  }
+}
+
+/* Slow ambient Ken Burns zoom for hero imagery */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.06) translate3d(-0.8%, -0.6%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Graceful dark shimmer skeleton while images load */
+@keyframes darkShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-dark {
+  background: linear-gradient(
+    110deg,
+    #0e0e10 25%,
+    #18181b 50%,
+    #0e0e10 75%
+  );
+  background-size: 200% 100%;
+  animation: darkShimmer 1.8s ease-in-out infinite;
+}
+
+/* Subtle organic analog film grain overlay */
+.film-grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  opacity: 0.032;
+}
+
+/* Soft radial studio spotlight */
+.studio-spotlight {
+  background: radial-gradient(
+    ellipse 60% 50% at 50% 0%,
+    rgba(255, 255, 255, 0.045),
+    transparent 70%
+  );
+}
+
+/* Subtle luxury card outer elevation */
+.card-luxury-shadow {
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.62);
+}
+
+/* Custom scrollbar for dark luxury presentation */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(207, 198, 184, 0.42);
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-ken-burns,
+  .skeleton-dark {
+    animation: none !important;
+  }
+}

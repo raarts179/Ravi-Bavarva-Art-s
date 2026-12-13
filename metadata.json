@@ -1,0 +1,6 @@
+{
+  "name": "Celestine — Fine Handcrafted Art & Bespoke Creations",
+  "description": "Commission bespoke charcoal studies, sculpted glass vessels, nocturne canvas paintings, and hand-bound linen keepsakes from Celestine Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
