@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowUpRight, Play, X, Youtube } from 'lucide-react';
-import { SITE_CONFIG, YouTubeReel } from '../config/siteConfig';
+import { assetUrl, SITE_CONFIG, YouTubeReel } from '../config/siteConfig';
 import { ArtImage, OrnamentDivider } from './ui/BrandMarks';
 
 const easeOutLuxury = [0.22, 1, 0.36, 1] as const;
-const CHANNEL_LOGO_SRC = '/assets/aistudio/IMG_2354_9886e239.png';
+const CHANNEL_LOGO_SRC = assetUrl('assets/aistudio/IMG_2354_9886e239.png');
 
 export const YouTubeSection: React.FC = () => {
   const [activeReel, setActiveReel] = useState<YouTubeReel | null>(null);

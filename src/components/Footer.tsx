@@ -12,9 +12,9 @@ import {
   X,
   Youtube,
 } from 'lucide-react';
-import { getWhatsAppUrl, SITE_CONFIG } from '../config/siteConfig';
+import { assetUrl, getWhatsAppUrl, SITE_CONFIG } from '../config/siteConfig';
 
-const FOOTER_LOGO_SRC = '/assets/aistudio/IMG_2354_9886e239.PNG';
+const FOOTER_LOGO_SRC = assetUrl('assets/aistudio/IMG_2354_9886e239.png');
 
 type LegalDoc = 'privacy' | 'terms' | null;
 

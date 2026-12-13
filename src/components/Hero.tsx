@@ -7,13 +7,14 @@ import {
   useTransform,
 } from 'motion/react';
 import { ArrowRight, ChevronDown } from 'lucide-react';
-import { SITE_CONFIG } from '../config/siteConfig';
+import { assetUrl, SITE_CONFIG } from '../config/siteConfig';
 import { ArtImage, OrnamentDivider } from './ui/BrandMarks';
 import { HeroDustCanvas } from './ui/AmbientEffects';
 
 const easeOutLuxury = [0.22, 1, 0.36, 1] as const;
-const HERO_BACKGROUND_IMAGE =
-  '/assets/aistudio/Gemini_Generated_Image_hz6401hz6401hz64_8f5e960f.png';
+const HERO_BACKGROUND_IMAGE = assetUrl(
+  'assets/aistudio/Gemini_Generated_Image_hz6401hz6401hz64_8f5e960f.png',
+);
 
 export const Hero: React.FC = () => {
   const sectionRef = useRef<HTMLElement | null>(null);

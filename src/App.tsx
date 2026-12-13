@@ -15,6 +15,7 @@ import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { Gallery } from './components/Gallery';
 import { YouTubeSection } from './components/YouTubeSection';
+import { Interior360Gallery } from './components/Interior360Gallery';
 import { CtaBanner } from './components/CtaBanner';
 import { Footer } from './components/Footer';
 import { FloatingUtilities } from './components/FloatingUtilities';
@@ -80,6 +81,7 @@ export default function App() {
           <Hero />
           <Gallery onCommissionSimilar={handleSelectService} />
           <YouTubeSection />
+          <Interior360Gallery onCommissionSimilar={handleSelectService} />
           <CtaBanner />
         </main>
 

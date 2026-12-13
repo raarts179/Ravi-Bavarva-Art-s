@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Facebook, Instagram, Menu, Phone, X, Youtube } from 'lucide-react';
-import { SITE_CONFIG } from '../config/siteConfig';
+import { assetUrl, SITE_CONFIG } from '../config/siteConfig';
 
-const BRAND_LOGO_SRC = '/assets/aistudio/IMG_2354_9886e239.png';
+const BRAND_LOGO_SRC = assetUrl('assets/aistudio/IMG_2354_9886e239.png');
 const HEADER_SOCIAL_ORDER = ['Instagram', 'Facebook', 'YouTube'] as const;
 
 interface HeaderProps {

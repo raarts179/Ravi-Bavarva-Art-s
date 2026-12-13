@@ -79,35 +79,41 @@ export interface YouTubeReel {
   alt: string;
 }
 
+export function assetUrl(path: string): string {
+  const base = import.meta.env.BASE_URL || './';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  return `${normalizedBase}${path.replace(/^\/+/, '')}`;
+}
+
 export const SITE_IMAGES = {
-  heroFlatlay: '/src/assets/images/hero_studio_flatlay_1796718757807.jpg',
-  aboutKeepsake: '/src/assets/images/regenerated_image_1796885607392.png',
-  graphiteStudy: '/src/assets/images/creation_graphite_study_1796718757462.jpg',
-  botanicalVessel: '/src/assets/images/regenerated_image_1796886178147.png',
-  nocturneCanvas: '/src/assets/images/creation_nocturne_canvas_1796718760401.jpg',
-  heirloomJournal: '/src/assets/images/creation_heirloom_journal_1796718761292.jpg',
-  colorPencilArt: '/src/assets/images/regenerated_image_1796735263365.png',
-  watercolorArt: '/src/assets/images/gallery_watercolor_art_1796732637415.jpg',
-  rangoliArt: '/src/assets/images/regenerated_image_1796890396251.png',
-  charcoalWoman: '/src/assets/images/regenerated_image_1796735773461.png',
-  charcoalChild: '/src/assets/images/gallery_charcoal_child_1796732992346.jpg',
-  charcoalCouple: '/src/assets/images/charcoal_portrait_couple_1796733216516.jpg',
-  charcoalMother: '/src/assets/images/regenerated_image_1796884929494.png',
-  charcoalShiva: '/src/assets/images/regenerated_image_1796884934538.png',
-  charcoalFather: '/src/assets/images/regenerated_image_1796884938852.png',
-  charcoalDancer: '/src/assets/images/regenerated_image_1796884943843.png',
-  charcoalKrishna: '/src/assets/images/regenerated_image_1796884948445.png',
-  charcoalFamily: '/src/assets/images/regenerated_image_1796885298449.png',
-  rangoliGanesh: '/src/assets/images/regenerated_image_1796890401609.png',
-  rangoliSanskarBharti: '/src/assets/images/regenerated_image_1796890406574.png',
-  rangoliRadhaKrishna: '/src/assets/images/regenerated_image_1796890411769.png',
-  rangoliDiwaliDiya: '/src/assets/images/regenerated_image_1796890417253.png',
-  rangoliKalashWedding: '/src/assets/images/regenerated_image_1796890422325.png',
-  rangoliShiva: '/src/assets/images/regenerated_image_1796890426367.png',
-  rangoliNew8: '/src/assets/images/regenerated_image_1796900002056.png',
-  charcoalChildFence: '/src/assets/images/regenerated_image_1796899853132.png',
-  ytThumbCharcoal: '/src/assets/images/regenerated_image_1796965933755.jpg',
-  ytThumbOil: '/src/assets/images/regenerated_image_1796966326234.jpg',
+  heroFlatlay: assetUrl('src/assets/images/hero_studio_flatlay_1796718757807.jpg'),
+  aboutKeepsake: assetUrl('src/assets/images/regenerated_image_1796885607392.png'),
+  graphiteStudy: assetUrl('src/assets/images/creation_graphite_study_1796718757462.jpg'),
+  botanicalVessel: assetUrl('src/assets/images/regenerated_image_1796886178147.png'),
+  nocturneCanvas: assetUrl('src/assets/images/creation_nocturne_canvas_1796718760401.jpg'),
+  heirloomJournal: assetUrl('src/assets/images/creation_heirloom_journal_1796718761292.jpg'),
+  colorPencilArt: assetUrl('src/assets/images/regenerated_image_1796735263365.png'),
+  watercolorArt: assetUrl('src/assets/images/gallery_watercolor_art_1796732637415.jpg'),
+  rangoliArt: assetUrl('src/assets/images/regenerated_image_1796890396251.png'),
+  charcoalWoman: assetUrl('src/assets/images/regenerated_image_1796735773461.png'),
+  charcoalChild: assetUrl('src/assets/images/gallery_charcoal_child_1796732992346.jpg'),
+  charcoalCouple: assetUrl('src/assets/images/charcoal_portrait_couple_1796733216516.jpg'),
+  charcoalMother: assetUrl('src/assets/images/regenerated_image_1796884929494.png'),
+  charcoalShiva: assetUrl('src/assets/images/regenerated_image_1796884934538.png'),
+  charcoalFather: assetUrl('src/assets/images/regenerated_image_1796884938852.png'),
+  charcoalDancer: assetUrl('src/assets/images/regenerated_image_1796884943843.png'),
+  charcoalKrishna: assetUrl('src/assets/images/regenerated_image_1796884948445.png'),
+  charcoalFamily: assetUrl('src/assets/images/regenerated_image_1796885298449.png'),
+  rangoliGanesh: assetUrl('src/assets/images/regenerated_image_1796890401609.png'),
+  rangoliSanskarBharti: assetUrl('src/assets/images/regenerated_image_1796890406574.png'),
+  rangoliRadhaKrishna: assetUrl('src/assets/images/regenerated_image_1796890411769.png'),
+  rangoliDiwaliDiya: assetUrl('src/assets/images/regenerated_image_1796890417253.png'),
+  rangoliKalashWedding: assetUrl('src/assets/images/regenerated_image_1796890422325.png'),
+  rangoliShiva: assetUrl('src/assets/images/regenerated_image_1796890426367.png'),
+  rangoliNew8: assetUrl('src/assets/images/regenerated_image_1796900002056.png'),
+  charcoalChildFence: assetUrl('src/assets/images/regenerated_image_1796899853132.png'),
+  ytThumbCharcoal: assetUrl('src/assets/images/regenerated_image_1796965933755.jpg'),
+  ytThumbOil: assetUrl('src/assets/images/regenerated_image_1796966326234.jpg'),
 } as const;
 
 export const SITE_CONFIG = {
